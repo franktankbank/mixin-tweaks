@@ -1,6 +1,6 @@
-package org.franktankbank.mixin;
+package io.github.franktankbank.mixin;
 
-import org.franktankbank.config.MixinTweaksConfig;
+import io.github.franktankbank.config.MixinTweaksConfig;
 
 import net.minecraft.client.CameraType;
 

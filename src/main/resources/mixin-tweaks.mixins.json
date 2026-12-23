@@ -1,6 +1,6 @@
 {
 	"required": true,
-	"package": "org.franktankbank.mixin",
+	"package": "io.github.franktankbank.mixin",
 	"compatibilityLevel": "${java}",
 	"injectors": {
 		"defaultRequire": 1

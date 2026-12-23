@@ -1,4 +1,4 @@
-package org.franktankbank.config;
+package io.github.franktankbank.config;
 
 import com.google.gson.GsonBuilder;
 
@@ -10,8 +10,8 @@ import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 
-import org.franktankbank.MixinTweaks;
-import org.franktankbank.config.categories.MainCategory;
+import io.github.franktankbank.MixinTweaks;
+import io.github.franktankbank.config.categories.MainCategory;
 
 public class MixinTweaksConfig {
     private static ConfigClassHandler<Config> HANDLER = ConfigClassHandler.createBuilder(Config.class)

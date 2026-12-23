@@ -21,20 +21,19 @@
   "environment": "client",
   "entrypoints": {
     "main": [
-      "org.franktankbank.MixinTweaks"
+      "io.github.franktankbank.MixinTweaks"
     ],
     "modmenu": [
-      "org.franktankbank.config.ModMenuIntegration"
+      "io.github.franktankbank.config.ModMenuIntegration"
     ]
   },
   "mixins": [
     "mixin-tweaks.mixins.json"
   ],
   "depends": {
-    "fabricloader": ">=0.17",
-    "fabric-api": ">=0.152.1+26.1.2",
-    "yet_another_config_lib_v3": ">=3.9.4",
-    "modmenu": ">=18.0.0-beta.1",
+    "fabricloader": ">=0.20",
+    "yet_another_config_lib_v3": ">=3.9.12",
+    "modmenu": ">=18.1.0-beta.2",
     "minecraft": "${minecraft}"
   },
   "custom": {

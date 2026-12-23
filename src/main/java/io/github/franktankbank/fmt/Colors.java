@@ -1,4 +1,4 @@
-package org.franktankbank.fmt;
+package io.github.franktankbank.fmt;
 
 public final class Colors {
     public static final Color RED = Color.fromHex("#f38ba8");

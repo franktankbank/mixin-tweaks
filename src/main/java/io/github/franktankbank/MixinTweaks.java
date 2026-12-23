@@ -1,4 +1,4 @@
-package org.franktankbank;
+package io.github.franktankbank;
 
 import net.fabricmc.api.ModInitializer;
 

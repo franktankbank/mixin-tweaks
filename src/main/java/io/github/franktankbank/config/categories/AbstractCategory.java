@@ -1,7 +1,7 @@
-package org.franktankbank.config.categories;
+package io.github.franktankbank.config.categories;
 
-import org.franktankbank.config.Config;
-import org.franktankbank.fmt.Colors;
+import io.github.franktankbank.config.Config;
+import io.github.franktankbank.fmt.Colors;
 
 import dev.isxander.yacl3.api.ConfigCategory;
 import dev.isxander.yacl3.api.Option;
